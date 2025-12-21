@@ -13,3 +13,5 @@ logs/
 *.log
 venv/
 env/
+outputs/gifs/lk_tracks.gif
+outputs/gifs/motion_mask.gif
