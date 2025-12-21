@@ -1,0 +1,15 @@
+*.mp4
+__pycache__/
+*.pyc
+data/processed/
+data/interim/
+.vscode/
+.env
+.env.*
+.DS_Store
+.idea/
+.ipynb_checkpoints/
+logs/
+*.log
+venv/
+env/
